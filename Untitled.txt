@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leakless Plumbing Solutions | Leicester Plumber</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f8;
+      color: #222;
+    }
+
+    header {
+      background-color: #0b5ed7;
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+    }
+
+    header p {
+      font-size: 18px;
+      margin: 15px 0 25px;
+    }
+
+    .btn {
+      background-color: #28a745;
+      color: white;
+      padding: 15px 30px;
+      text-decoration: none;
+      font-size: 20px;
+      border-radius: 5px;
+      display: inline-block;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    section {
+      background: white;
+      padding: 30px;
+      margin-top: 20px;
+      border-radius: 6px;
+    }
+
+    section h2 {
+      color: #0b5ed7;
+      margin-top: 0;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .contact {
+      background-color: #0b5ed7;
+      color: white;
+      text-align: center;
+    }
+
+    .contact a {
+      color: white;
+      font-size: 24px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Leakless Plumbing Solutions</h1>
+    <p>24/7 Emergency Plumber in Leicester & Surrounding Areas</p>
+    <a href="tel:07XXXXXXXXX" class="btn">CALL NOW</a>
+  </header>
+
+  <div class="container">
+
+    <section>
+      <h2>About Us</h2>
+      <p>
+        Leakless Plumbing Solutions provides fast, reliable, and affordable plumbing
+        services across Leicester. From emergency leaks to general plumbing repairs,
+        we deliver professional results with no hassle.
+      </p>
+    </section>
+
+    <section>
+      <h2>Our Services</h2>
+      <ul>
+        <li>Emergency plumbing & leak repairs</li>
+        <li>Blocked drains & toilets</li>
+        <li>Burst pipes & water leaks</li>
+        <li>Tap, sink & pipe repairs</li>
+        <li>Bathroom & kitchen plumbing</li>
+        <li>General plumbing maintenance</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Why Choose Us?</h2>
+      <ul>
+        <li>Fast local response in Leicester</li>
+        <li>Honest and competitive pricing</li>
+        <li>Reliable & professional service</li>
+        <li>Available 24/7 for emergencies</li>
+        <li>Fully insured workmanship</li>
+      </ul>
+    </section>
+
+    <section class="contact">
+      <h2>Need a Plumber Now?</h2>
+      <p>Call us today for immediate assistance</p>
+      <a href="tel:07XXXXXXXXX">📞 07XXXXXXXXX</a>
+    </section>
+
+  </div>
+
+  <footer>
+    © 2026 Leakless Plumbing Solutions | Leicester
+  </footer>
+
+</body>
+</html>
